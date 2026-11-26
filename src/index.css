@@ -1,0 +1,85 @@
+@import "tailwindcss";
+
+@layer base {
+  body {
+    font-family: 'Nunito', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    background-color: #F7F9FA;
+    color: #3C3C3C;
+  }
+
+  code, pre, .font-mono {
+    font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+  }
+}
+
+/* Duolingo-style 3D tactile button helpers */
+.btn-duo-green {
+  background-color: #58CC02;
+  color: #ffffff;
+  border-bottom: 4px solid #46A302;
+  transition: transform 0.1s ease, filter 0.1s ease, border-bottom-width 0.1s ease;
+}
+.btn-duo-green:hover:not(:disabled) {
+  filter: brightness(1.05);
+}
+.btn-duo-green:active:not(:disabled) {
+  transform: translateY(2px);
+  border-bottom-width: 2px;
+}
+
+.btn-duo-blue {
+  background-color: #1CB0F6;
+  color: #ffffff;
+  border-bottom: 4px solid #1488C4;
+  transition: transform 0.1s ease, filter 0.1s ease, border-bottom-width 0.1s ease;
+}
+.btn-duo-blue:hover:not(:disabled) {
+  filter: brightness(1.05);
+}
+.btn-duo-blue:active:not(:disabled) {
+  transform: translateY(2px);
+  border-bottom-width: 2px;
+}
+
+.btn-duo-orange {
+  background-color: #FF9600;
+  color: #ffffff;
+  border-bottom: 4px solid #CC7800;
+  transition: transform 0.1s ease, filter 0.1s ease, border-bottom-width 0.1s ease;
+}
+.btn-duo-orange:hover:not(:disabled) {
+  filter: brightness(1.05);
+}
+.btn-duo-orange:active:not(:disabled) {
+  transform: translateY(2px);
+  border-bottom-width: 2px;
+}
+
+.btn-duo-purple {
+  background-color: #CE82FF;
+  color: #ffffff;
+  border-bottom: 4px solid #A55EE0;
+  transition: transform 0.1s ease, filter 0.1s ease, border-bottom-width 0.1s ease;
+}
+.btn-duo-purple:hover:not(:disabled) {
+  filter: brightness(1.05);
+}
+.btn-duo-purple:active:not(:disabled) {
+  transform: translateY(2px);
+  border-bottom-width: 2px;
+}
+
+.btn-duo-outline {
+  background-color: #ffffff;
+  color: #4B4B4B;
+  border: 2px solid #E5E5E5;
+  border-bottom: 4px solid #D4D4D4;
+  transition: transform 0.1s ease, background-color 0.15s ease, border-color 0.15s ease;
+}
+.btn-duo-outline:hover:not(:disabled) {
+  background-color: #F7F7F7;
+}
+.btn-duo-outline:active:not(:disabled) {
+  transform: translateY(2px);
+  border-bottom-width: 2px;
+}
